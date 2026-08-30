@@ -35,7 +35,7 @@
   },
   "devDependencies": {
     "@eslint/js": "^10",
-    "eslint": "^10.8.1",
+    "eslint": "^10.9.1",
     "eslint-config-prettier": "^10",
     "globals": "^16",
     "prettier": "^3.9.6",
